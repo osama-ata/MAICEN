@@ -1,0 +1,1505 @@
+{
+  "generatedAt": "2026-05-31T12:18:20.290Z",
+  "project": {
+    "selector": "Sam's",
+    "id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff",
+    "title": "Sam's"
+  },
+  "docsPath": "/Users/osamata/coding/M7U3/docs.md",
+  "endpointCount": 33,
+  "seeds": {
+    "workspaces": {
+      "id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+      "title": "Assignment Projects",
+      "row": {
+        "id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+        "title": "Assignment Projects",
+        "project_count": 27,
+        "updated_at": "2026-05-11T17:15:33.446Z",
+        "created_at": "2026-05-10T16:17:35.015Z"
+      }
+    },
+    "models": {
+      "id": "c8f70e2f-e626-4182-9738-52b684137092",
+      "title": "BUINDING_R4_GROUP5.rvt",
+      "row": {
+        "id": "c8f70e2f-e626-4182-9738-52b684137092",
+        "title": "BUINDING_R4_GROUP5.rvt",
+        "updated_at": "2026-05-31T11:19:38.841Z",
+        "created_at": "2026-05-31T11:19:38.841Z"
+      }
+    },
+    "milestones": {
+      "id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+      "title": "Milestone 1",
+      "row": {
+        "id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+        "title": "Milestone 1",
+        "description": null,
+        "start_date": null,
+        "end_date": null,
+        "position": 1,
+        "milestone_group": null,
+        "updated_at": "2026-05-31T10:47:04.981Z",
+        "created_at": "2026-05-31T10:47:04.981Z"
+      }
+    },
+    "informationRequirements": {
+      "id": "05985116-05be-468f-9a29-4b93a9a191df",
+      "title": "Type Name",
+      "row": {
+        "id": "05985116-05be-468f-9a29-4b93a9a191df",
+        "title": "Type Name",
+        "description": "",
+        "value": "",
+        "type": "IFC",
+        "data_type": "Any value (including empty)",
+        "property_category": null,
+        "unit": null,
+        "updated_at": "2026-05-31T11:01:23.934Z",
+        "created_at": "2026-05-31T11:00:09.519Z"
+      }
+    },
+    "scopeRows": {
+      "id": "2b092a9e-b6e9-4f9f-a29d-29e7b707b66f",
+      "title": "Adobe block wall systems",
+      "row": {
+        "id": "2b092a9e-b6e9-4f9f-a29d-29e7b707b66f",
+        "title": "Adobe block wall systems",
+        "row_type": "task",
+        "parent_id": null,
+        "position": 0,
+        "code": "Ss_25_13_05",
+        "code_prefix": "",
+        "full_code": "Ss_25_13_05",
+        "subtitle": null,
+        "entity_type": "IfcWall",
+        "updated_at": "2026-05-31T10:48:15.373Z",
+        "created_at": "2026-05-31T10:47:05.639Z"
+      }
+    },
+    "users": {
+      "id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+      "title": "Osama Ata",
+      "row": {
+        "id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+        "name": "Osama Ata",
+        "email": "me@osamata.com",
+        "updated_at": "2026-05-31T10:08:16.883Z",
+        "created_at": "2026-05-11T17:41:39.534Z"
+      }
+    },
+    "projectTeams": {
+      "id": "c6456770-a7ff-4a23-bb21-a70402330405",
+      "title": "Manager",
+      "row": {
+        "id": "c6456770-a7ff-4a23-bb21-a70402330405",
+        "title": "Manager",
+        "team_name": "My Team",
+        "abbreviation": "ABC",
+        "highlight_color": "#4596ec",
+        "image_url": null,
+        "position": 0,
+        "is_prospective": false,
+        "updated_at": "2026-05-31T10:41:36.869Z",
+        "created_at": "2026-05-31T10:41:36.869Z"
+      }
+    },
+    "taskStatuses": {
+      "id": "007be0a8-27c4-421b-a68f-4b407807b4d4",
+      "title": "Verified",
+      "row": {
+        "id": "007be0a8-27c4-421b-a68f-4b407807b4d4",
+        "title": "Verified",
+        "position": 6,
+        "color": "#77CCB4",
+        "updated_at": "2026-05-31T10:41:36.819Z",
+        "created_at": "2026-05-31T10:41:36.819Z"
+      }
+    },
+    "scopeTasks": {
+      "id": "df2ceaa3-107b-44d0-b061-38a7b8afa312",
+      "title": "",
+      "row": {
+        "id": "df2ceaa3-107b-44d0-b061-38a7b8afa312",
+        "start_date": "2026-06-01T00:00:00.000Z",
+        "end_date": "2026-06-08T00:00:00.000Z",
+        "project_team_id": "c6456770-a7ff-4a23-bb21-a70402330405",
+        "user_id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+        "task_status_id": "cc3a0107-6837-49ee-a13e-d70799864e1c",
+        "is_verified": false,
+        "scope_row_id": "2b092a9e-b6e9-4f9f-a29d-29e7b707b66f",
+        "milestone_id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+        "parent_id": null,
+        "updated_at": "2026-05-31T11:41:15.629Z",
+        "created_at": "2026-05-31T10:47:06.205Z"
+      }
+    },
+    "modelVersions": {
+      "id": "64fa5331-636d-4bcb-ae28-b1a5bd4c6da7",
+      "title": "V001",
+      "row": {
+        "id": "64fa5331-636d-4bcb-ae28-b1a5bd4c6da7",
+        "model_id": "c8f70e2f-e626-4182-9738-52b684137092",
+        "title": "V001",
+        "status": "success",
+        "model_indexed": true,
+        "output_type": "svf2",
+        "file_type": "rvt",
+        "updated_at": "2026-05-31T11:41:28.492Z",
+        "created_at": "2026-05-31T11:19:38.852Z"
+      }
+    }
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects",
+      "description": "List projects",
+      "resolvedPath": "/projects",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 30,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/workspaces",
+      "description": "List workspaces",
+      "resolvedPath": "/workspaces",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/workspaces",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 2,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks",
+      "description": "List scope tasks",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks/:id",
+      "description": "Get scope task",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope task not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks/:id/fields",
+      "description": "Task fields",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/fields",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/fields",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope task not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks/:id/information-requirements",
+      "description": "Task information requirements",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/information-requirements",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/information-requirements",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope task not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks/:id/model-status",
+      "description": "Task model status",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/model-status",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/model-status",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope task not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-tasks/:id/model-status/:information_requirement_id/elements",
+      "description": "Task model-status elements",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/model-status/05985116-05be-468f-9a29-4b93a9a191df/elements",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks/:id/model-status/05985116-05be-468f-9a29-4b93a9a191df/elements",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope task not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/task-statuses",
+      "description": "List task statuses",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 6,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/task-statuses/:id",
+      "description": "Get task status",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses/007be0a8-27c4-421b-a68f-4b407807b4d4",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses/007be0a8-27c4-421b-a68f-4b407807b4d4",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/milestone-groups",
+      "description": "List milestone groups",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/milestone-groups/:id",
+      "description": "Get milestone group",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups/:id",
+      "unresolvedParams": [
+        "id"
+      ],
+      "probeStatus": "unresolved"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/milestones",
+      "description": "List milestones",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/milestones/:id",
+      "description": "Get milestone",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones/85e979d3-0bd4-4fa1-b238-def1046d603b",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones/85e979d3-0bd4-4fa1-b238-def1046d603b",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/requirement-tags",
+      "description": "List requirement tags",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/requirement-tags/:id",
+      "description": "Get requirement tag",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags/:id",
+      "unresolvedParams": [
+        "id"
+      ],
+      "probeStatus": "unresolved"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/information-requirements",
+      "description": "List information requirements",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 5,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/information-requirements/:id",
+      "description": "Get information requirement",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements/:id",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"information requirement not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/information-requirements/:id/requirement-tags",
+      "description": "Requirement tags for requirement",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements/:id/requirement-tags",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements/:id/requirement-tags",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"information requirement not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-rows",
+      "description": "List scope rows",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-rows/:id",
+      "description": "Get scope row",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows/:id",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope row not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/scope-rows/:id/model_links",
+      "description": "Linked elements for scope row",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows/:id/model_links",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows/:id/model_links",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"scope row not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/models",
+      "description": "List models",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/models/:id",
+      "description": "Get model",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/models/:model_id/model_versions",
+      "description": "List model versions",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/models/:model_id/model_versions/:id",
+      "description": "Get model version",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions/:id",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"model version not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/work-packages",
+      "description": "List work packages",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/work-packages/:id",
+      "description": "Get work package",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages/:id",
+      "unresolvedParams": [
+        "id"
+      ],
+      "probeStatus": "unresolved"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/users",
+      "description": "List project users",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/users/:id",
+      "description": "Get project user",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users/e284299a-5600-4ee7-8402-8cfc49f9e024",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users/e284299a-5600-4ee7-8402-8cfc49f9e024",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 0,
+      "keys": [
+        "data",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/project-teams",
+      "description": "List project teams",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams",
+      "unresolvedParams": [],
+      "probeStatus": "ok",
+      "status": 200,
+      "itemCount": 1,
+      "keys": [
+        "data",
+        "pagination",
+        "meta"
+      ]
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/project-teams/:id",
+      "description": "Get project team",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams/:id",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams/:id",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"project team not found\"}}"
+    },
+    {
+      "method": "GET",
+      "templatePath": "/external/v1/projects/:project_id/project-teams/:id/users",
+      "description": "Users in project team",
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams/:id/users",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams/:id/users",
+      "unresolvedParams": [],
+      "probeStatus": "error",
+      "status": 404,
+      "error": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"project team not found\"}}"
+    }
+  ],
+  "payloads": {
+    "GET /external/v1/projects": {
+      "resolvedPath": "/projects",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "Sam's",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Africa/Cairo",
+            "updated_at": "2026-05-31T11:59:28.071Z",
+            "created_at": "2026-05-31T10:41:36.792Z"
+          },
+          {
+            "id": "76855919-a145-4eee-bf53-ba09bd9e95bf",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_Amira ElSaeed",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Africa/Cairo",
+            "updated_at": "2026-05-31T09:15:25.262Z",
+            "created_at": "2026-05-31T03:56:59.324Z"
+          },
+          {
+            "id": "983a8755-9a3b-48da-b1ee-e59449b94cc8",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN1125_M7U3_MALAK YASEEN",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/Toronto",
+            "updated_at": "2026-05-31T03:39:38.148Z",
+            "created_at": "2026-05-31T03:36:40.140Z"
+          },
+          {
+            "id": "5be0e30d-22d2-4f2b-a9f7-f1b672a96ca8",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN1125_M7_U3_IndividualAssignment_RafaelCervantes",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Singapore",
+            "updated_at": "2026-05-31T05:56:55.016Z",
+            "created_at": "2026-05-31T02:31:38.858Z"
+          },
+          {
+            "id": "628593db-df60-4426-9005-3f64f908ee85",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7_U3_Salem Ba Brahem",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Riyadh",
+            "updated_at": "2026-05-31T02:53:08.029Z",
+            "created_at": "2026-05-30T22:44:53.192Z"
+          },
+          {
+            "id": "988421af-19c8-43fe-ab07-88f86007c2bb",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7_U3_LETICIA CLEMENTE",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/New_York",
+            "updated_at": "2026-05-30T14:07:25.290Z",
+            "created_at": "2026-05-30T14:07:25.290Z"
+          },
+          {
+            "id": "63b8e264-eaa3-42e9-a41a-ca85a31229f1",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_Zeinab Mostafa",
+            "archived": false,
+            "address": "103 N Broadway, Knoxville, TN 37902, USA",
+            "description": "Autodesk Revit sample",
+            "standard": "None",
+            "timezone": "Africa/Cairo",
+            "updated_at": "2026-05-30T19:38:11.305Z",
+            "created_at": "2026-05-30T09:34:00.089Z"
+          },
+          {
+            "id": "6e4f3af6-721e-4f5b-ba2c-3cc6e8967a7e",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_M7U3_Ayman Esawy",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Riyadh",
+            "updated_at": "2026-05-30T08:37:33.151Z",
+            "created_at": "2026-05-30T07:10:32.417Z"
+          },
+          {
+            "id": "57b3c06b-5180-4bff-b8fa-9466459b5021",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7_U3_ALAA ELAYYAN",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Riyadh",
+            "updated_at": "2026-05-28T19:33:25.220Z",
+            "created_at": "2026-05-28T19:33:25.220Z"
+          },
+          {
+            "id": "1c77370b-3b91-40d0-ac47-cc3ff1be79cb",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7U3 Individual Assignment Rakesh Pandey",
+            "archived": false,
+            "address": null,
+            "description": "Sample Project",
+            "standard": "None",
+            "timezone": "Asia/Dubai",
+            "updated_at": "2026-05-30T05:33:25.601Z",
+            "created_at": "2026-05-28T14:40:11.195Z"
+          },
+          {
+            "id": "bb7bc510-6b79-48e3-9ad6-d7a53391f717",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7-U3_Indv Assign_Shoaib Jasim",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/Toronto",
+            "updated_at": "2026-05-28T03:45:17.577Z",
+            "created_at": "2026-05-28T03:45:17.577Z"
+          },
+          {
+            "id": "c23b910e-c5f8-467b-8515-125eddfbc66f",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7U3_Ahmad Younis",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Dubai",
+            "updated_at": "2026-05-27T11:32:06.221Z",
+            "created_at": "2026-05-27T11:32:06.221Z"
+          },
+          {
+            "id": "c2eec76f-63c7-457e-ba91-95f6b5d894cb",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_MO",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Africa/Nairobi",
+            "updated_at": "2026-05-26T13:25:49.072Z",
+            "created_at": "2026-05-26T13:25:49.072Z"
+          },
+          {
+            "id": "e4b209e2-7565-4745-9558-909c1a90aaa7",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7U3_Individual Assignment Vagia Dimara",
+            "archived": false,
+            "address": "Plannerly Campus, Example Project",
+            "description": "BIM Model Quality Assurance workflow targeting the Curtain Wall \nSystem — Panels and Mullions — as a coordinated architectural \nassembly. This project establishes checkable requirements, \ngenerates an AI-assisted model checking ruleset, and produces \na combined QA report aligned with quantity and cost estimation \nrequirements. Architectural model: Plannerly-ARC.rvt V001.",
+            "standard": "None",
+            "timezone": "Europe/Athens",
+            "updated_at": "2026-05-31T11:38:28.893Z",
+            "created_at": "2026-05-25T10:59:49.590Z"
+          },
+          {
+            "id": "309bccc1-ab06-4cb8-aea3-1ec666229eef",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3 Individual Assignment Joud El Riachi",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Riyadh",
+            "updated_at": "2026-05-29T05:11:47.072Z",
+            "created_at": "2026-05-24T21:36:07.593Z"
+          },
+          {
+            "id": "8c72961f-ddb1-4ecb-ba06-e43486afc146",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3 Individual Assignment - Pavla Hornicka",
+            "archived": false,
+            "address": "Pasohlávky, Česko",
+            "description": "AI-assisted BIM project setup and model validation aligned with quantity and cost estimation requirements.",
+            "standard": "None",
+            "timezone": "Europe/Berlin",
+            "updated_at": "2026-05-24T19:46:33.852Z",
+            "created_at": "2026-05-22T18:43:56.164Z"
+          },
+          {
+            "id": "4366fa3d-0397-4bb5-8762-14507a792eb2",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_EREZ BADER",
+            "archived": false,
+            "address": "123 Harbour Street, Sydney NSW 2000, Australia",
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Jerusalem",
+            "updated_at": "2026-05-30T18:56:27.825Z",
+            "created_at": "2026-05-20T21:55:33.904Z"
+          },
+          {
+            "id": "beb55686-57e0-4395-987f-f851f25ddbac",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_Erez",
+            "archived": true,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Jerusalem",
+            "updated_at": "2026-05-20T21:54:59.440Z",
+            "created_at": "2026-05-17T20:37:50.673Z"
+          },
+          {
+            "id": "53e4e886-cca4-4163-bdeb-4e87e1bb0739",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3_MM",
+            "archived": false,
+            "address": "Drammensveien 130, B11, 0277 Oslo, Norway",
+            "description": "Office space",
+            "standard": "ISO 19650 + LOD",
+            "timezone": "Europe/Oslo",
+            "updated_at": "2026-05-31T11:58:35.830Z",
+            "created_at": "2026-05-17T20:23:36.504Z"
+          },
+          {
+            "id": "e84b3e74-745d-4b27-8e19-c2957ec083b9",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "M7U3 - assignment_Carlo Cogni",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "UTC",
+            "updated_at": "2026-05-20T20:26:09.012Z",
+            "created_at": "2026-05-17T16:25:45.940Z"
+          },
+          {
+            "id": "edc5e227-8277-4a28-865d-03c0fe0050e7",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3_Mohamad Jaber",
+            "archived": false,
+            "address": "Module-level academic submission (no physical address)",
+            "description": "AI-assisted BIM verification project for swing doorsets, demonstrating requirements-driven model checking aligned with cost estimation. Multi-cycle verification across two BIM tool origins to surface real-world data heterogeneity.",
+            "standard": "LOD US BIM Forum",
+            "timezone": "Asia/Beirut",
+            "updated_at": "2026-05-26T12:18:23.863Z",
+            "created_at": "2026-05-17T15:49:10.069Z"
+          },
+          {
+            "id": "848562da-34af-4693-8940-a0ad42001f05",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "26ca3928-bc14-457b-b034-226b6db77fe1",
+            "title": "Untitled Project",
+            "archived": true,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/Los_Angeles",
+            "updated_at": "2026-05-14T01:52:40.440Z",
+            "created_at": "2026-05-13T17:14:40.090Z"
+          },
+          {
+            "id": "887cac46-d2db-45af-b0a6-dbc065f3d515",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3_Individual Assignment_TalinAG",
+            "archived": false,
+            "address": "Plannerly Building",
+            "description": "Mock-up model for Educational purposes",
+            "standard": "None",
+            "timezone": "Asia/Amman",
+            "updated_at": "2026-05-20T17:43:33.787Z",
+            "created_at": "2026-05-13T16:07:51.860Z"
+          },
+          {
+            "id": "e8cac70b-03cf-4693-9ec0-fc04d0cc52f8",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3_Individual Assignment Peace Olaniyi",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Europe/London",
+            "updated_at": "2026-05-25T15:11:26.847Z",
+            "created_at": "2026-05-13T16:06:37.886Z"
+          },
+          {
+            "id": "030924bc-bdf8-455e-aefd-70ee4569c59c",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "26ca3928-bc14-457b-b034-226b6db77fe1",
+            "title": "My Project",
+            "archived": true,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/Los_Angeles",
+            "updated_at": "2026-05-14T01:52:38.114Z",
+            "created_at": "2026-05-13T15:24:25.175Z"
+          },
+          {
+            "id": "af6960bd-8cc1-4446-8417-bf9fe6c87ab3",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3 Individual Assignment Neil Remmington",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Asia/Dubai",
+            "updated_at": "2026-05-25T06:18:09.954Z",
+            "created_at": "2026-05-13T10:13:44.742Z"
+          },
+          {
+            "id": "747ffb33-ed5a-41c4-affc-783001fa48ac",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN_1125_M7U3",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "LOD US BIM Forum",
+            "timezone": "Asia/Beirut",
+            "updated_at": "2026-05-28T14:16:37.649Z",
+            "created_at": "2026-05-12T15:52:14.299Z"
+          },
+          {
+            "id": "98d03c07-d45a-4f9e-a216-f122daf6c96f",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "MAICEN-1125-M7_U3 Individual Assignment  Mark Shane Haines",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "ISO 19650",
+            "timezone": "Europe/Berlin",
+            "updated_at": "2026-05-13T18:25:40.383Z",
+            "created_at": "2026-05-11T20:36:32.789Z"
+          },
+          {
+            "id": "d25873a2-9b80-4404-9de4-599721377d52",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "26ca3928-bc14-457b-b034-226b6db77fe1",
+            "title": "Example Project",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "Australia/Sydney",
+            "updated_at": "2026-05-13T20:24:37.886Z",
+            "created_at": "2026-05-10T16:19:17.529Z"
+          },
+          {
+            "id": "b25970bb-5f33-477b-9631-219743bd094f",
+            "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414",
+            "workspace_id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "M7-U3_EliaReyes",
+            "archived": false,
+            "address": null,
+            "description": null,
+            "standard": "None",
+            "timezone": "America/Chicago",
+            "updated_at": "2026-05-31T00:10:50.155Z",
+            "created_at": "2023-11-24T14:10:29.821Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:08.286210Z",
+          "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414"
+        }
+      }
+    },
+    "GET /external/v1/workspaces": {
+      "resolvedPath": "/workspaces",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/workspaces",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "39666410-d223-4d79-b317-a61ff0dff2cc",
+            "title": "Assignment Projects",
+            "project_count": 27,
+            "updated_at": "2026-05-11T17:15:33.446Z",
+            "created_at": "2026-05-10T16:17:35.015Z"
+          },
+          {
+            "id": "26ca3928-bc14-457b-b034-226b6db77fe1",
+            "title": "Example Project",
+            "project_count": 3,
+            "updated_at": "2026-05-11T17:15:23.875Z",
+            "created_at": "2026-05-10T16:17:34.970Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:08.568459Z",
+          "account_id": "0ff8afaf-e254-40b0-a3d2-cdbd5c3cd414"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/scope-tasks": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-tasks",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "df2ceaa3-107b-44d0-b061-38a7b8afa312",
+            "start_date": "2026-06-01T00:00:00.000Z",
+            "end_date": "2026-06-08T00:00:00.000Z",
+            "project_team_id": "c6456770-a7ff-4a23-bb21-a70402330405",
+            "user_id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+            "task_status_id": "cc3a0107-6837-49ee-a13e-d70799864e1c",
+            "is_verified": false,
+            "scope_row_id": "2b092a9e-b6e9-4f9f-a29d-29e7b707b66f",
+            "milestone_id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+            "parent_id": null,
+            "updated_at": "2026-05-31T11:41:15.629Z",
+            "created_at": "2026-05-31T10:47:06.205Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:09.018569Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/task-statuses": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "007be0a8-27c4-421b-a68f-4b407807b4d4",
+            "title": "Verified",
+            "position": 6,
+            "color": "#77CCB4",
+            "updated_at": "2026-05-31T10:41:36.819Z",
+            "created_at": "2026-05-31T10:41:36.819Z"
+          },
+          {
+            "id": "d60d77c3-ad6c-4c6e-8975-fe9d9d86a964",
+            "title": "Complete",
+            "position": 5,
+            "color": "#00CE6C",
+            "updated_at": "2026-05-31T10:41:36.817Z",
+            "created_at": "2026-05-31T10:41:36.817Z"
+          },
+          {
+            "id": "5426cc02-2fcc-48d5-943d-4bd3c10585e4",
+            "title": "Started",
+            "position": 4,
+            "color": "#FF148A",
+            "updated_at": "2026-05-31T10:41:36.814Z",
+            "created_at": "2026-05-31T10:41:36.814Z"
+          },
+          {
+            "id": "c03c30cb-6b04-4595-ae0d-48d0b5010693",
+            "title": "Approved",
+            "position": 3,
+            "color": "#3F9BFF",
+            "updated_at": "2026-05-31T10:41:36.811Z",
+            "created_at": "2026-05-31T10:41:36.811Z"
+          },
+          {
+            "id": "fc5329a0-c64a-48cb-9551-c6cf851c41fb",
+            "title": "Proposed",
+            "position": 2,
+            "color": "#FFA800",
+            "updated_at": "2026-05-31T10:41:36.808Z",
+            "created_at": "2026-05-31T10:41:36.808Z"
+          },
+          {
+            "id": "cc3a0107-6837-49ee-a13e-d70799864e1c",
+            "title": "Pending",
+            "position": 1,
+            "color": "#c1c1c1",
+            "updated_at": "2026-05-31T10:41:36.804Z",
+            "created_at": "2026-05-31T10:41:36.804Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:12.229948Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/task-statuses/:id": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses/007be0a8-27c4-421b-a68f-4b407807b4d4",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/task-statuses/007be0a8-27c4-421b-a68f-4b407807b4d4",
+      "status": 200,
+      "payload": {
+        "data": {
+          "id": "007be0a8-27c4-421b-a68f-4b407807b4d4",
+          "title": "Verified",
+          "position": 6,
+          "color": "#77CCB4",
+          "updated_at": "2026-05-31T10:41:36.819Z",
+          "created_at": "2026-05-31T10:41:36.819Z"
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:12.921114Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/milestone-groups": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestone-groups",
+      "status": 200,
+      "payload": {
+        "data": [],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:13.192102Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/milestones": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+            "title": "Milestone 1",
+            "description": null,
+            "start_date": null,
+            "end_date": null,
+            "position": 1,
+            "milestone_group": null,
+            "updated_at": "2026-05-31T10:47:04.981Z",
+            "created_at": "2026-05-31T10:47:04.981Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:13.425042Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/milestones/:id": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones/85e979d3-0bd4-4fa1-b238-def1046d603b",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/milestones/85e979d3-0bd4-4fa1-b238-def1046d603b",
+      "status": 200,
+      "payload": {
+        "data": {
+          "id": "85e979d3-0bd4-4fa1-b238-def1046d603b",
+          "title": "Milestone 1",
+          "description": null,
+          "start_date": null,
+          "end_date": null,
+          "position": 1,
+          "milestone_group": null,
+          "updated_at": "2026-05-31T10:47:04.981Z",
+          "created_at": "2026-05-31T10:47:04.981Z"
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:13.842736Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/requirement-tags": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/requirement-tags",
+      "status": 200,
+      "payload": {
+        "data": [],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:14.212103Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/information-requirements": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/information-requirements",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "05985116-05be-468f-9a29-4b93a9a191df",
+            "title": "Type Name",
+            "description": "",
+            "value": "",
+            "type": "IFC",
+            "data_type": "Any value (including empty)",
+            "property_category": null,
+            "unit": null,
+            "updated_at": "2026-05-31T11:01:23.934Z",
+            "created_at": "2026-05-31T11:00:09.519Z"
+          },
+          {
+            "id": "00e60e8a-db43-47fd-8b9a-d37f9aa29da0",
+            "title": "Volume",
+            "description": "",
+            "value": "",
+            "type": "IFC",
+            "data_type": "Any value (including empty)",
+            "property_category": null,
+            "unit": null,
+            "updated_at": "2026-05-31T11:00:09.507Z",
+            "created_at": "2026-05-31T11:00:09.507Z"
+          },
+          {
+            "id": "8ad7ad93-ea3e-472e-8c75-d0712d38a68e",
+            "title": "Area",
+            "description": "",
+            "value": "",
+            "type": "IFC",
+            "data_type": "Any value (including empty)",
+            "property_category": null,
+            "unit": null,
+            "updated_at": "2026-05-31T11:00:09.494Z",
+            "created_at": "2026-05-31T11:00:09.494Z"
+          },
+          {
+            "id": "780f45e3-812e-4805-a2d0-b13a549750aa",
+            "title": "Fire Rating",
+            "description": "",
+            "value": "",
+            "type": "IFC",
+            "data_type": "Any value (including empty)",
+            "property_category": null,
+            "unit": null,
+            "updated_at": "2026-05-31T11:37:16.670Z",
+            "created_at": "2026-05-31T11:00:09.481Z"
+          },
+          {
+            "id": "2098aa9d-cf8b-4113-84f9-308df12fb80d",
+            "title": "Acoustic Rating",
+            "description": "",
+            "value": "",
+            "type": "IFC",
+            "data_type": "Any value (including empty)",
+            "property_category": null,
+            "unit": null,
+            "updated_at": "2026-05-31T11:36:33.482Z",
+            "created_at": "2026-05-31T11:00:09.465Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:14.426137Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/scope-rows": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/scope-rows",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "2b092a9e-b6e9-4f9f-a29d-29e7b707b66f",
+            "title": "Adobe block wall systems",
+            "row_type": "task",
+            "parent_id": null,
+            "position": 0,
+            "code": "Ss_25_13_05",
+            "code_prefix": "",
+            "full_code": "Ss_25_13_05",
+            "subtitle": null,
+            "entity_type": "IfcWall",
+            "updated_at": "2026-05-31T10:48:15.373Z",
+            "created_at": "2026-05-31T10:47:05.639Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:15.459907Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/models": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "c8f70e2f-e626-4182-9738-52b684137092",
+            "title": "BUINDING_R4_GROUP5.rvt",
+            "updated_at": "2026-05-31T11:19:38.841Z",
+            "created_at": "2026-05-31T11:19:38.841Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:16.642329Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/models/:id": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092",
+      "status": 200,
+      "payload": {
+        "data": {
+          "id": "c8f70e2f-e626-4182-9738-52b684137092",
+          "title": "BUINDING_R4_GROUP5.rvt",
+          "updated_at": "2026-05-31T11:19:38.841Z",
+          "created_at": "2026-05-31T11:19:38.841Z"
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:17.039516Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/models/:model_id/model_versions": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/models/c8f70e2f-e626-4182-9738-52b684137092/model_versions",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "64fa5331-636d-4bcb-ae28-b1a5bd4c6da7",
+            "model_id": "c8f70e2f-e626-4182-9738-52b684137092",
+            "title": "V001",
+            "status": "success",
+            "model_indexed": true,
+            "output_type": "svf2",
+            "file_type": "rvt",
+            "updated_at": "2026-05-31T11:41:28.492Z",
+            "created_at": "2026-05-31T11:19:38.852Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:17.417617Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/work-packages": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/work-packages",
+      "status": 200,
+      "payload": {
+        "data": [],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:18.177319Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/users": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+            "name": "Osama Ata",
+            "email": "me@osamata.com",
+            "updated_at": "2026-05-31T10:08:16.883Z",
+            "created_at": "2026-05-11T17:41:39.534Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:18.381196Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/users/:id": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users/e284299a-5600-4ee7-8402-8cfc49f9e024",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/users/e284299a-5600-4ee7-8402-8cfc49f9e024",
+      "status": 200,
+      "payload": {
+        "data": {
+          "id": "e284299a-5600-4ee7-8402-8cfc49f9e024",
+          "name": "Osama Ata",
+          "email": "me@osamata.com",
+          "updated_at": "2026-05-31T10:08:16.883Z",
+          "created_at": "2026-05-11T17:41:39.534Z"
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:18.807346Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    },
+    "GET /external/v1/projects/:project_id/project-teams": {
+      "resolvedPath": "/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams",
+      "resolvedUrl": "https://api.plannerly.com/external/v1/projects/b5f6e4ec-3285-44b3-b7da-36b54f56f4ff/project-teams",
+      "status": 200,
+      "payload": {
+        "data": [
+          {
+            "id": "c6456770-a7ff-4a23-bb21-a70402330405",
+            "title": "Manager",
+            "team_name": "My Team",
+            "abbreviation": "ABC",
+            "highlight_color": "#4596ec",
+            "image_url": null,
+            "position": 0,
+            "is_prospective": false,
+            "updated_at": "2026-05-31T10:41:36.869Z",
+            "created_at": "2026-05-31T10:41:36.869Z"
+          }
+        ],
+        "pagination": {
+          "next_cursor": null,
+          "has_more": false
+        },
+        "meta": {
+          "generated_at": "2026-05-31T12:18:19.121483Z",
+          "project_id": "b5f6e4ec-3285-44b3-b7da-36b54f56f4ff"
+        }
+      }
+    }
+  }
+}

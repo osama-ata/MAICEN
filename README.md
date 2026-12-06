@@ -11,11 +11,17 @@ The repository is organized by course modules. Each module's folder contains the
 
 ```
 .
-├── M2U1/           # FIDIC Notice Generator
-├── M2U2/           # Project Data Handling with Python
-├── M2U3/           # RAG Mini Project (n8n)
-├── M4U1/           # Predictive Engine for Building Energy Efficiency
-├── M4U2/           # NLP for Construction Document Analysis
+├── M2U1/   FIDIC Notice Generator
+├── M2U2/   Project Data Handling with Python
+├── M2U3/   RAG Mini Project (n8n)
+├── M3U3/   PPE compliance detection (YOLO)
+├── M4U1/   Predictive Engine for Building Energy Efficiency
+├── M4U2/   NLP for Construction Document Analysis
+├── M7U3/   Plannerly: AI-generated contract, model checking and QA dashboard
+├── M7U5/   BIM Metadata Extractor (pyRevit)
+├── M8U2/   Data Visualisation for Project Management
+├── M8U3/   Full-screen 3D model viewer (GLB and Gaussian splats)
+├── M9U4/   ArcGIS Online diagnosis map
 └── README.md
 ```
 
@@ -26,8 +32,22 @@ The repository is organized by course modules. Each module's folder contains the
 | [M2U1](./M2U1/) | FIDIC Notice Generator                           | A tool to automate the generation of FIDIC notices based on contract conditions.                                                                                |
 | [M2U2](./M2U2/) | Project Data Handling with Python                | A Python script for analyzing project cost data, highlighting overruns and delays.                                                                              |
 | [M2U3](./M2U3/) | RAG Mini Project (n8n)                           | A simple RAG-style workflow that loads project data, filters relevant subsets, and answers using only retrieved context.                                        |
+| [M3U3](./M3U3/) | PPE Compliance Detection (YOLO)                  | Computer-vision pipeline that detects workers with and without personal protective equipment, refactored from a notebook into a modular Python package.         |
 | [M4U1](./M4U1/) | Predictive Engine for Building Energy Efficiency | Supervised ML pipeline (Linear Regression vs Random Forest) to predict Heating Load from building geometry. Random Forest achieved R² = 0.9977.                 |
 | [M4U2](./M4U2/) | NLP for Construction Document Analysis           | Rule-based NLP pipeline to extract structured data from an unstructured construction contract, with summarisation, prompt engineering, and critical commentary. |
+| [M7U3](./M7U3/) | Plannerly AI Workflow and QA Dashboard           | AI-assisted project contract and model-checking ruleset in Plannerly, with a script-built dashboard combining check results and quantity/cost alignment.        |
+| [M7U5](./M7U5/) | BIM Metadata Extractor                           | pyRevit tool that extracts structural and spatial metadata from a Revit model through the Revit API, with a technical report.                                   |
+| [M8U2](./M8U2/) | Data Visualisation for Project Management        | Executive project-review dashboard and reporting summary built from an IFC-derived project dataset.                                                             |
+| [M8U3](./M8U3/) | Full-Screen 3D Model Viewer                      | Lightweight viewer for GLB models and Gaussian splats. Source only here; models are not included. Live preview: <https://maicen.github.io/m8-u3-3d-viewer/>     |
+| [M9U4](./M9U4/) | ArcGIS Online Diagnosis Map                      | Web-map diagnosis and deliverables for South New Brighton / Southshore, Christchurch.                                                                           |
+
+## Group Work
+
+Group assignments are credited to the whole team and are not republished here.
+
+- **M4U3**: PPE Compliance Detection System, Group 5. See <https://github.com/osama-ata/M4U3>.
+- **M6U1-U2**: Parametric Building Design with Grasshopper and Rhino.Inside Revit, Group 5.
+- **M6U3**: BIM workflow automation analysis and redesign, group assignment.
 
 ## Running the Code
 

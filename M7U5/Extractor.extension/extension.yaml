@@ -1,0 +1,10 @@
+# Defines this as a standard UI extension
+type: extension
+name: "BIM Data Extractor"
+description: "Data extraction and analysis for Revit"
+author: "Osama Ata"
+author_profile: "https://github.com/Osama-Ata"
+url: "https://github.com/Osama-Ata/BIMDataExtractor"
+
+# Advanced performance configuration
+rocket_mode_compatible: true

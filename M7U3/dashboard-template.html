@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>__REPORT_TITLE__ | Plannerly Estimate Dashboard</title>
+    <style>
+        :root {
+            --brand-primary: #0f172a;
+            --brand-hover: #1f2937;
+            --brand-soft: #dbeafe;
+            --brand-accent: #1d4ed8;
+            --ink: #0b1220;
+            --muted: #52607a;
+            --panel: #ffffff;
+            --bg-a: #eef2ff;
+            --bg-b: #f8fafc;
+            --line: #dbe2f1;
+            --good: #166534;
+            --bad: #b91c1c;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+            color: var(--ink);
+            background: radial-gradient(circle at 10% 10%, var(--bg-a), var(--bg-b));
+        }
+
+        .wrap {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+        }
+
+        .header-card {
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .header-band {
+            background: linear-gradient(120deg, var(--brand-primary), var(--brand-accent));
+            color: #fff;
+            padding: 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .brand-block {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+        }
+
+        .brand-logo {
+            width: 56px;
+            height: 56px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 6px;
+            object-fit: contain;
+        }
+
+        .title-line {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 0.01em;
+        }
+
+        .meta-line {
+            margin: 4px 0 0;
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 8px;
+            padding: 12px 16px 16px;
+            font-size: 0.86rem;
+            color: var(--muted);
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .kpi h3 {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.84rem;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+        }
+
+        .kpi strong {
+            display: block;
+            margin-top: 8px;
+            font-size: 1.4rem;
+            color: var(--ink);
+        }
+
+        .controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+            align-items: center;
+        }
+
+        .risk-slider {
+            width: 100%;
+            accent-color: var(--brand-primary);
+        }
+
+        .pill-note {
+            background: var(--brand-soft);
+            color: var(--brand-primary);
+            border: 1px solid color-mix(in srgb, var(--brand-primary) 20%, white);
+            border-radius: 999px;
+            padding: 7px 12px;
+            font-size: 0.86rem;
+            display: inline-block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+        }
+
+        th,
+        td {
+            border-bottom: 1px solid var(--line);
+            text-align: left;
+            padding: 10px 8px;
+            vertical-align: middle;
+        }
+
+        th {
+            color: var(--muted);
+            text-transform: uppercase;
+            font-size: 0.74rem;
+            letter-spacing: 0.08em;
+        }
+
+        .rate-input,
+        .inline-input {
+            width: 100%;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 7px 8px;
+            font: inherit;
+            background: #fff;
+        }
+
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+            align-items: center;
+        }
+
+        .toggle-chip {
+            border: 1px solid var(--brand-primary);
+            color: var(--brand-primary);
+            background: #fff;
+            border-radius: 999px;
+            padding: 6px 10px;
+            cursor: pointer;
+            font-size: 0.82rem;
+            transition: all 0.15s ease;
+        }
+
+        .toggle-chip.active {
+            color: #fff;
+            background: var(--brand-primary);
+        }
+
+        .chart-wrap {
+            width: 100%;
+            overflow-x: auto;
+            min-height: 320px;
+        }
+
+        canvas {
+            max-height: 360px;
+            width: 100%;
+        }
+
+        .evm-strip {
+            margin-top: 12px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 10px;
+        }
+
+        .evm-kpi {
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 10px;
+            background: #fff;
+        }
+
+        .evm-kpi label {
+            font-size: 0.72rem;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .evm-kpi strong {
+            display: block;
+            margin-top: 5px;
+            font-size: 1.08rem;
+        }
+
+        .good {
+            color: var(--good);
+        }
+
+        .bad {
+            color: var(--bad);
+        }
+
+        .section-title {
+            margin: 0 0 10px;
+            font-size: 1.06rem;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .small {
+            margin: 6px 0 0;
+            color: var(--muted);
+            font-size: 0.82rem;
+        }
+
+        .mono {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.82rem;
+            white-space: pre-wrap;
+            background: #0f172a;
+            color: #dbeafe;
+            border-radius: 12px;
+            padding: 12px;
+            overflow-x: auto;
+        }
+
+        @media (max-width: 640px) {
+            .title-line {
+                font-size: 1.02rem;
+            }
+
+            .wrap {
+                padding: 10px;
+            }
+
+            .card {
+                border-radius: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="wrap">
+        <section class="card header-card">
+            <div class="header-band">
+                <div class="brand-block">
+                    <img id="logoImage" class="brand-logo" alt="Company logo">
+                    <div>
+                        <p class="title-line" id="reportTitle">__REPORT_TITLE__</p>
+                        <p class="meta-line">Verified quantities from Plannerly External API</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="meta-line">Source: __SITE_URL__</p>
+                </div>
+            </div>
+            <div class="meta-grid" id="metaGrid"></div>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">KPI Snapshot</h2>
+            <div class="kpi-grid">
+                <div class="kpi">
+                    <h3>Verified Elements</h3><strong id="kpiCount">0</strong>
+                </div>
+                <div class="kpi">
+                    <h3>Total Area</h3><strong id="kpiArea">0</strong>
+                </div>
+                <div class="kpi">
+                    <h3>Total Volume</h3><strong id="kpiVolume">0</strong>
+                </div>
+                <div class="kpi">
+                    <h3>Base Estimate</h3><strong id="kpiBase">$0</strong>
+                </div>
+                <div class="kpi">
+                    <h3>Risk-Adjusted Total</h3><strong id="kpiRisk">$0</strong>
+                </div>
+            </div>
+            <div class="controls">
+                <div>
+                    <label for="riskSlider">Indicative risk contingency</label>
+                    <input class="risk-slider" id="riskSlider" type="range" min="0" max="30" step="1" value="10">
+                    <p id="riskLabel" class="small">Risk allowance: 10% -> $0 contingency</p>
+                </div>
+                <div>
+                    <label for="durationInput">Duration (periods)</label>
+                    <input id="durationInput" class="inline-input" type="number" min="1" step="1">
+                    <p class="small">Editable fallback when milestone dates are unavailable.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">Grouped Estimate Table</h2>
+            <p class="pill-note">Unit rates are indicative and editable. Quantities remain API-derived.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type Name</th>
+                        <th>Fire Rating</th>
+                        <th>Acoustic Rating</th>
+                        <th>Elements</th>
+                        <th>Area</th>
+                        <th>Volume</th>
+                        <th>Indicative Unit Rate ($ / area)</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody id="estimateTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">Cash Flow Scenarios (Cumulative)</h2>
+            <div class="toolbar">
+                <button class="toggle-chip active" data-scenario="A">A Front-loaded</button>
+                <button class="toggle-chip active" data-scenario="B">B Baseline S-curve</button>
+                <button class="toggle-chip active" data-scenario="C">C Back-loaded</button>
+            </div>
+            <div class="chart-wrap"><canvas id="scenarioChart"></canvas></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Period</th>
+                        <th>A</th>
+                        <th>B</th>
+                        <th>C</th>
+                    </tr>
+                </thead>
+                <tbody id="scenarioTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">Earned Value Management</h2>
+            <div class="controls">
+                <div>
+                    <label for="statusDate">Status date</label>
+                    <input id="statusDate" class="inline-input" type="date">
+                </div>
+                <div>
+                    <label for="percentComplete">Percent complete</label>
+                    <input id="percentComplete" class="inline-input" type="number" min="0" max="100" step="1" value="0">
+                </div>
+                <div>
+                    <label for="actualCost">Actual cost to date (USD)</label>
+                    <input id="actualCost" class="inline-input" type="number" min="0" step="100" value="0">
+                </div>
+            </div>
+            <div class="chart-wrap"><canvas id="evmChart"></canvas></div>
+            <div class="evm-strip" id="evmStrip"></div>
+        </section>
+
+        <section class="card">
+            <h2 class="section-title">Provenance</h2>
+            <pre class="mono" id="provenanceBlock"></pre>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script>
+        (() => {
+            'use strict';
+
+            const fallbackPayload = {
+                elementContext: 'Template Preview',
+                websiteUrl: 'https://plannerly.com',
+                branding: {
+                    logoDataUri: '',
+                    logoSourceUrl: '',
+                    primaryColor: '#0f172a',
+                    primaryHover: '#1f2937',
+                    primarySoft: '#dbeafe',
+                    accentColor: '#1d4ed8',
+                    usedFallbackColors: true
+                },
+                data: {
+                    project: { id: 'n/a', title: 'Template Preview' },
+                    model: { id: 'n/a', title: 'n/a', versionId: 'n/a', versionTitle: 'n/a' },
+                    scope: {
+                        milestoneId: '',
+                        milestoneTitle: '',
+                        taskStatusId: '',
+                        taskStatusTitle: '',
+                        scopeTaskIds: [],
+                        scopeTaskTitle: '',
+                        scopeRowIds: [],
+                        scopeRowTitle: '',
+                        scopeRowCode: '',
+                        scopeRowEntityType: '',
+                        startDate: '',
+                        endDate: '',
+                        timelineMonths: 12,
+                        periodLabels: []
+                    },
+                    filters: {
+                        assemblyCode: 'n/a',
+                        entityType: null,
+                        scope_task_ids: [],
+                        scope_row_ids: []
+                    },
+                    aggregates: {
+                        groups: [],
+                        totals: {
+                            verifiedElementCount: 0,
+                            areaValue: 0,
+                            areaUnit: '',
+                            volumeValue: 0,
+                            volumeUnit: ''
+                        },
+                        crossCheck: {
+                            rawCount: 0,
+                            groupedCount: 0,
+                            rawArea: 0,
+                            groupedArea: 0,
+                            rawVolume: 0,
+                            groupedVolume: 0,
+                            parseErrors: []
+                        }
+                    },
+                    requirementsRecheckNeeded: false,
+                    generatedAt: new Date().toISOString()
+                }
+            };
+
+            const encodedPayload = '__PAYLOAD_BASE64__';
+            const unresolvedPayloadToken = '__PAYLOAD_' + 'BASE64__';
+            let payload = fallbackPayload;
+
+            if (window.__PAYLOAD_JSON__) {
+                payload = window.__PAYLOAD_JSON__;
+            } else if (encodedPayload !== unresolvedPayloadToken) {
+                try {
+                    payload = JSON.parse(atob(encodedPayload));
+                } catch (error) {
+                    console.warn('Embedded payload decode failed. Using fallback payload.', error);
+                }
+            } else {
+                console.warn('Template payload token not replaced. Open dashboard.html or run npm run build:dashboard.');
+            }
+            const appState = {
+                visibleScenario: { A: true, B: true, C: true },
+                riskPercent: 10,
+                durationPeriods: payload.data.scope.timelineMonths || 12,
+                tableRates: [],
+                scenarioChart: null,
+                evmChart: null,
+                chartJsNoticeShown: false,
+                lastComputed: null
+            };
+
+            const rootStyle = document.documentElement.style;
+            rootStyle.setProperty('--brand-primary', payload.branding.primaryColor || '#0f172a');
+            rootStyle.setProperty('--brand-hover', payload.branding.primaryHover || '#1f2937');
+            rootStyle.setProperty('--brand-soft', payload.branding.primarySoft || '#dbeafe');
+            rootStyle.setProperty('--brand-accent', payload.branding.accentColor || '#1d4ed8');
+
+            const formatCurrency = (value) => {
+                return new Intl.NumberFormat('en-US', {
+                    style: 'currency',
+                    currency: 'USD',
+                    maximumFractionDigits: 0
+                }).format(Number.isFinite(value) ? value : 0);
+            };
+
+            const formatNumber = (value, decimals = 2) => {
+                return Number(value || 0).toLocaleString('en-US', {
+                    maximumFractionDigits: decimals
+                });
+            };
+
+            const scenarioFractionA = (ratio) => Math.pow(ratio, 0.55);
+            const scenarioFractionB = (ratio) => 3 * ratio * ratio - 2 * ratio * ratio * ratio;
+            const scenarioFractionC = (ratio) => Math.pow(ratio, 1.8);
+
+            const clamp = (value, minValue, maxValue) => Math.max(minValue, Math.min(maxValue, value));
+
+            const statusDateBounds = (() => {
+                const startText = payload.data.scope.startDate || '';
+                const endText = payload.data.scope.endDate || '';
+                if (!startText || !endText) {
+                    return null;
+                }
+                const start = new Date(startText + 'T00:00:00Z');
+                const end = new Date(endText + 'T00:00:00Z');
+                if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime()) || end < start) {
+                    return null;
+                }
+                return { start, end };
+            })();
+
+            const resolveDefaultStatusDate = () => {
+                if (!statusDateBounds) {
+                    return new Date().toISOString().slice(0, 10);
+                }
+                const now = new Date();
+                if (now < statusDateBounds.start) {
+                    const delta = statusDateBounds.end.getTime() - statusDateBounds.start.getTime();
+                    const point = new Date(statusDateBounds.start.getTime() + delta * 0.3);
+                    return point.toISOString().slice(0, 10);
+                }
+                if (now > statusDateBounds.end) {
+                    return statusDateBounds.end.toISOString().slice(0, 10);
+                }
+                return now.toISOString().slice(0, 10);
+            };
+
+            const getStatusRatio = (dateString) => {
+                if (!statusDateBounds) {
+                    return 0.3;
+                }
+                const dateValue = new Date(dateString + 'T00:00:00Z');
+                const total = statusDateBounds.end.getTime() - statusDateBounds.start.getTime();
+                if (total <= 0) {
+                    return 1;
+                }
+                const elapsed = clamp(dateValue.getTime() - statusDateBounds.start.getTime(), 0, total);
+                return elapsed / total;
+            };
+
+            const getPeriodLabels = (count) => {
+                const base = payload.data.scope.periodLabels || [];
+                if (base.length === count) {
+                    return base;
+                }
+                const output = [];
+                for (let index = 0; index < count; index += 1) {
+                    output.push('Period ' + (index + 1));
+                }
+                return output;
+            };
+
+            const buildScenarioValues = (periodCount, totalValue) => {
+                const labels = getPeriodLabels(periodCount);
+                const scenarios = { A: [], B: [], C: [] };
+                for (let index = 0; index < periodCount; index += 1) {
+                    const ratio = periodCount === 1 ? 1 : index / (periodCount - 1);
+                    scenarios.A.push(totalValue * scenarioFractionA(ratio));
+                    scenarios.B.push(totalValue * scenarioFractionB(ratio));
+                    scenarios.C.push(totalValue * scenarioFractionC(ratio));
+                }
+                scenarios.A[periodCount - 1] = totalValue;
+                scenarios.B[periodCount - 1] = totalValue;
+                scenarios.C[periodCount - 1] = totalValue;
+                return { labels, scenarios };
+            };
+
+            const renderMetadata = () => {
+                const rows = [
+                    ['Project', payload.data.project.title + ' (' + payload.data.project.id + ')'],
+                    ['Model', payload.data.model.title + ' (' + payload.data.model.id + ')'],
+                    ['Version', payload.data.model.versionTitle + ' (' + payload.data.model.versionId + ')'],
+                    ['Milestone', (payload.data.scope.milestoneTitle || 'n/a') + ' (' + (payload.data.scope.milestoneId || 'n/a') + ')'],
+                    ['Task Status', (payload.data.scope.taskStatusTitle || 'n/a') + ' (' + (payload.data.scope.taskStatusId || 'n/a') + ')'],
+                    ['Scope Task', payload.data.scope.scopeTaskTitle || 'n/a'],
+                    ['Scope Row', (payload.data.scope.scopeRowTitle || 'n/a') + ' [' + (payload.data.scope.scopeRowCode || 'n/a') + ']'],
+                    ['Entity Type', payload.data.scope.scopeRowEntityType || payload.data.filters.entityType || 'n/a']
+                ];
+                const grid = document.getElementById('metaGrid');
+                grid.innerHTML = rows.map((entry) => '<div><strong>' + entry[0] + ':</strong> ' + entry[1] + '</div>').join('');
+            };
+
+            const renderTable = () => {
+                const body = document.getElementById('estimateTableBody');
+                const groups = payload.data.aggregates.groups;
+                if (!groups || groups.length === 0) {
+                    appState.tableRates = [];
+                    const rowCode = payload.data.scope.scopeRowCode || payload.data.filters.assemblyCode || 'n/a';
+                    const entityType = payload.data.filters.entityType || payload.data.scope.scopeRowEntityType || 'n/a';
+                    body.innerHTML = '<tr><td colspan="8">No verified elements returned for code ' + rowCode + ' and entity ' + entityType + ' under the selected scope filters.</td></tr>';
+                    return;
+                }
+                appState.tableRates = groups.map((group) => Number(group.defaultRate || 12));
+
+                body.innerHTML = groups.map((group, index) => {
+                    const area = Number(group.areaValue || 0);
+                    return '<tr>' +
+                        '<td>' + group.typeName + '</td>' +
+                        '<td>' + group.fireRating + '</td>' +
+                        '<td>' + group.acousticRating + '</td>' +
+                        '<td>' + formatNumber(group.elementCount, 0) + '</td>' +
+                        '<td>' + formatNumber(area, 2) + ' ' + (group.areaUnit || '') + '</td>' +
+                        '<td>' + formatNumber(group.volumeValue, 2) + ' ' + (group.volumeUnit || '') + '</td>' +
+                        '<td><input class="rate-input" data-index="' + index + '" type="number" min="0" step="0.1" value="' + appState.tableRates[index] + '"></td>' +
+                        '<td data-subtotal="' + index + '">' + formatCurrency(area * appState.tableRates[index]) + '</td>' +
+                        '</tr>';
+                }).join('');
+
+                body.querySelectorAll('.rate-input').forEach((input) => {
+                    input.addEventListener('input', (event) => {
+                        const node = event.currentTarget;
+                        const index = Number(node.dataset.index);
+                        appState.tableRates[index] = Number(node.value || 0);
+                        recalculate();
+                    });
+                });
+            };
+
+            const calculateBaseEstimate = () => {
+                return payload.data.aggregates.groups.reduce((sum, group, index) => {
+                    return sum + Number(group.areaValue || 0) * Number(appState.tableRates[index] || 0);
+                }, 0);
+            };
+
+            const renderSubtotals = () => {
+                payload.data.aggregates.groups.forEach((group, index) => {
+                    const node = document.querySelector('[data-subtotal="' + index + '"]');
+                    if (node) {
+                        const value = Number(group.areaValue || 0) * Number(appState.tableRates[index] || 0);
+                        node.textContent = formatCurrency(value);
+                    }
+                });
+            };
+
+            const fillKpis = (baseEstimate, riskAdjusted, contingency) => {
+                const totals = payload.data.aggregates.totals;
+                document.getElementById('kpiCount').textContent = formatNumber(totals.verifiedElementCount, 0);
+                document.getElementById('kpiArea').textContent = formatNumber(totals.areaValue, 2) + ' ' + (totals.areaUnit || '');
+                document.getElementById('kpiVolume').textContent = formatNumber(totals.volumeValue, 2) + ' ' + (totals.volumeUnit || '');
+                document.getElementById('kpiBase').textContent = formatCurrency(baseEstimate);
+                document.getElementById('kpiRisk').textContent = formatCurrency(riskAdjusted);
+                document.getElementById('riskLabel').textContent = 'Risk allowance: ' + appState.riskPercent + '% -> ' + formatCurrency(contingency) + ' contingency';
+            };
+
+            const renderScenarioTable = (labels, scenarios) => {
+                const body = document.getElementById('scenarioTableBody');
+                body.innerHTML = labels.map((label, index) => {
+                    const prevA = index === 0 ? 0 : scenarios.A[index - 1];
+                    const prevB = index === 0 ? 0 : scenarios.B[index - 1];
+                    const prevC = index === 0 ? 0 : scenarios.C[index - 1];
+                    return '<tr>' +
+                        '<td>' + label + '</td>' +
+                        '<td>' + formatCurrency(scenarios.A[index] - prevA) + '</td>' +
+                        '<td>' + formatCurrency(scenarios.B[index] - prevB) + '</td>' +
+                        '<td>' + formatCurrency(scenarios.C[index] - prevC) + '</td>' +
+                        '</tr>';
+                }).join('');
+            };
+
+            const upsertScenarioChart = (labels, scenarios) => {
+                const entries = [
+                    { key: 'A', label: 'A Front-loaded', color: '#0ea5e9' },
+                    { key: 'B', label: 'B Baseline', color: '#4f46e5' },
+                    { key: 'C', label: 'C Back-loaded', color: '#f59e0b' }
+                ].filter((entry) => appState.visibleScenario[entry.key]);
+
+                const datasets = entries.map((entry) => ({
+                    label: entry.label,
+                    data: scenarios[entry.key],
+                    borderColor: entry.color,
+                    tension: 0.24,
+                    borderWidth: 2,
+                    fill: false
+                }));
+
+                const host = document.getElementById('scenarioChart');
+                if (!window.Chart) {
+                    if (!appState.chartJsNoticeShown) {
+                        host.insertAdjacentHTML('afterend', '<p class="small">Chart.js unavailable in this environment; table remains authoritative.</p>');
+                        appState.chartJsNoticeShown = true;
+                    }
+                    return;
+                }
+
+                if (!appState.scenarioChart) {
+                    appState.scenarioChart = new window.Chart(host.getContext('2d'), {
+                        type: 'line',
+                        data: { labels, datasets },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: { legend: { position: 'bottom' } },
+                            scales: { y: { ticks: { callback: (value) => formatCurrency(value) } } }
+                        }
+                    });
+                } else {
+                    appState.scenarioChart.data.labels = labels;
+                    appState.scenarioChart.data.datasets = datasets;
+                    appState.scenarioChart.update();
+                }
+            };
+
+            const upsertEvmChart = (labels, scenarioB, statusIndex, metrics, riskAdjustedTotal) => {
+                const evSeries = labels.map((_, index) => (index <= statusIndex ? metrics.ev : null));
+                const acSeries = labels.map((_, index) => (index <= statusIndex ? metrics.ac : null));
+                const eacSeries = labels.map((_, index) => {
+                    if (index < statusIndex) {
+                        return null;
+                    }
+                    if (metrics.ev <= 0) {
+                        return riskAdjustedTotal;
+                    }
+                    return scenarioB[index] * (metrics.ac / metrics.ev);
+                });
+
+                const datasets = [
+                    { label: 'PV Baseline', data: scenarioB, borderColor: '#4f46e5', tension: 0.24, borderWidth: 2, fill: false },
+                    { label: 'EV', data: evSeries, borderColor: '#16a34a', tension: 0, borderWidth: 2, fill: false },
+                    { label: 'AC', data: acSeries, borderColor: '#ef4444', tension: 0, borderWidth: 2, fill: false },
+                    { label: 'EAC Projection', data: eacSeries, borderColor: '#f97316', tension: 0.24, borderWidth: 2, borderDash: [6, 6], fill: false }
+                ];
+
+                if (!window.Chart) {
+                    return;
+                }
+
+                const host = document.getElementById('evmChart');
+                if (!appState.evmChart) {
+                    appState.evmChart = new window.Chart(host.getContext('2d'), {
+                        type: 'line',
+                        data: { labels, datasets },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: { legend: { position: 'bottom' } },
+                            scales: { y: { ticks: { callback: (value) => formatCurrency(value) } } }
+                        }
+                    });
+                } else {
+                    appState.evmChart.data.labels = labels;
+                    appState.evmChart.data.datasets = datasets;
+                    appState.evmChart.update();
+                }
+            };
+
+            const renderEvmStrip = (metrics) => {
+                const rows = [
+                    ['CV', metrics.cv],
+                    ['SV', metrics.sv],
+                    ['CPI', metrics.cpi],
+                    ['SPI', metrics.spi],
+                    ['EAC', metrics.eac],
+                    ['VAC', metrics.vac]
+                ];
+
+                const node = document.getElementById('evmStrip');
+                node.innerHTML = rows.map((entry) => {
+                    const isRatio = entry[0] === 'CPI' || entry[0] === 'SPI';
+                    const value = entry[1];
+                    const className = typeof value === 'number' && value >= 0 ? 'good' : 'bad';
+                    const text = isRatio ? (typeof value === 'number' ? value.toFixed(2) : 'N/A') : formatCurrency(value);
+                    return '<div class="evm-kpi"><label>' + entry[0] + '</label><strong class="' + className + '">' + text + '</strong></div>';
+                }).join('');
+            };
+
+            const buildProvenance = (computed) => {
+                const lines = [
+                    'project_id: ' + payload.data.project.id,
+                    'project_title: ' + payload.data.project.title,
+                    'model_id: ' + payload.data.model.id,
+                    'model_version_id: ' + payload.data.model.versionId,
+                    'milestone_id: ' + (payload.data.scope.milestoneId || 'n/a'),
+                    'scope_task_ids: ' + JSON.stringify(payload.data.scope.scopeTaskIds),
+                    'filters: ' + JSON.stringify(payload.data.filters),
+                    'requirements_recheck_needed: ' + payload.data.requirementsRecheckNeeded,
+                    'generated_at: ' + payload.data.generatedAt,
+                    'branding: logo_source=' + (payload.branding.logoSourceUrl || 'n/a') + ', primary=' + payload.branding.primaryColor + ', fallback=' + payload.branding.usedFallbackColors,
+                    'cross_check: ' + JSON.stringify(payload.data.aggregates.crossCheck),
+                    'scenario_end_values: ' + JSON.stringify(computed.scenarioFinals)
+                ];
+                return lines.join('\n');
+            };
+
+            const recalculate = () => {
+                renderSubtotals();
+
+                const baseEstimate = calculateBaseEstimate();
+                const contingency = baseEstimate * (appState.riskPercent / 100);
+                const riskAdjusted = baseEstimate + contingency;
+
+                fillKpis(baseEstimate, riskAdjusted, contingency);
+
+                const labelsAndScenarios = buildScenarioValues(appState.durationPeriods, riskAdjusted);
+                const labels = labelsAndScenarios.labels;
+                const scenarios = labelsAndScenarios.scenarios;
+
+                upsertScenarioChart(labels, scenarios);
+                renderScenarioTable(labels, scenarios);
+
+                const statusRatio = getStatusRatio(document.getElementById('statusDate').value);
+                const statusIndex = Math.round(statusRatio * (labels.length - 1));
+
+                const percentComplete = clamp(Number(document.getElementById('percentComplete').value || 0), 0, 100);
+                const actualCost = Math.max(0, Number(document.getElementById('actualCost').value || 0));
+
+                const bac = riskAdjusted;
+                const pv = scenarios.B[statusIndex] || 0;
+                const ev = bac * (percentComplete / 100);
+                const ac = actualCost;
+                const cv = ev - ac;
+                const sv = ev - pv;
+                const cpi = ac > 0 ? ev / ac : null;
+                const spi = pv > 0 ? ev / pv : null;
+                const eac = cpi && cpi > 0 ? bac / cpi : bac;
+                const etc = eac - ac;
+                const vac = bac - eac;
+
+                const metrics = { bac, pv, ev, ac, cv, sv, cpi, spi, eac, etc, vac };
+                upsertEvmChart(labels, scenarios.B, statusIndex, metrics, riskAdjusted);
+                renderEvmStrip(metrics);
+
+                appState.lastComputed = {
+                    baseEstimate,
+                    riskAdjusted,
+                    scenarioFinals: {
+                        A: scenarios.A[scenarios.A.length - 1],
+                        B: scenarios.B[scenarios.B.length - 1],
+                        C: scenarios.C[scenarios.C.length - 1]
+                    }
+                };
+
+                document.getElementById('provenanceBlock').textContent = buildProvenance(appState.lastComputed);
+            };
+
+            const bindControls = () => {
+                const riskSlider = document.getElementById('riskSlider');
+                riskSlider.addEventListener('input', () => {
+                    appState.riskPercent = Number(riskSlider.value || 10);
+                    recalculate();
+                });
+
+                const durationInput = document.getElementById('durationInput');
+                durationInput.value = appState.durationPeriods;
+                durationInput.addEventListener('input', () => {
+                    appState.durationPeriods = Math.max(1, Number(durationInput.value || 1));
+                    recalculate();
+                });
+
+                const statusDate = document.getElementById('statusDate');
+                statusDate.value = resolveDefaultStatusDate();
+                if (statusDateBounds) {
+                    statusDate.min = statusDateBounds.start.toISOString().slice(0, 10);
+                    statusDate.max = statusDateBounds.end.toISOString().slice(0, 10);
+                }
+                statusDate.addEventListener('input', recalculate);
+                document.getElementById('percentComplete').addEventListener('input', recalculate);
+                document.getElementById('actualCost').addEventListener('input', recalculate);
+
+                document.querySelectorAll('.toggle-chip').forEach((chip) => {
+                    chip.addEventListener('click', () => {
+                        const key = chip.dataset.scenario;
+                        appState.visibleScenario[key] = !appState.visibleScenario[key];
+                        chip.classList.toggle('active', appState.visibleScenario[key]);
+                        recalculate();
+                    });
+                });
+            };
+
+            const initialize = () => {
+                const logoNode = document.getElementById('logoImage');
+                if (payload.branding.logoDataUri) {
+                    logoNode.src = payload.branding.logoDataUri;
+                } else {
+                    logoNode.style.display = 'none';
+                }
+                renderMetadata();
+                renderTable();
+                bindControls();
+                recalculate();
+            };
+
+            initialize();
+        })();
+    </script>
+</body>
+
+</html>

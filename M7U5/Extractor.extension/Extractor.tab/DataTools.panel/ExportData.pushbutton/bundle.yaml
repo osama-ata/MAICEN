@@ -1,0 +1,18 @@
+title:
+  en_us: "Export Model Data"
+  fr_fr: "Exporter les données du modèle"
+  de_de: "Modelldaten exportieren"
+
+tooltip:
+  en_us: >-
+    Collects selected building elements (Walls, Doors, Windows, Rooms) from the active Revit model, converts dimensions to metric units, and exports metadata to JSON and CSV.
+    
+    Shift+Click: Opens the Configuration Panel to change the export directory, toggle categories, or enable the AI QA Auditor LLM observations.
+  fr_fr: >-
+    Collecte les éléments de construction sélectionnés (murs, portes, fenêtres, pièces) à partir du modèle Revit actif, convertit en unités métriques et exporte vers JSON et CSV.
+    
+    Maj+Clic: Ouvre le panneau de configuration pour modifier le dossier d'exportation, filtrer les catégories ou configurer l'analyse AI.
+
+author: "Osama Ata"
+min_revit_version: "2022"
+max_revit_version: "2027"

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "exported": "20260614_181035", 
+    "tool": "BIMDataExtractor v2.0", 
+    "project": "BUINDING_R4_GROUP5", 
+    "counts": {
+      "walls": 1234, 
+      "doors": 129, 
+      "rooms": 162, 
+      "windows": 167
+    }
+  }, 
+  "elements": {
+    "walls": [
+      {
+        "level": "GROUND FLOOR", 
+        "length_m": 3.375, 
+        "function": null, 
+        "category": "Wall", 
+        "name": "ALV_9_PINT_PINT", 
+        "area_m2": 8.5770999999999997, 
+        "element_id": 
