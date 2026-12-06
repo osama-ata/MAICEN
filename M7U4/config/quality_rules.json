@@ -1,0 +1,69 @@
+{
+    "q05_expected_properties": [
+        {
+            "element_type": "IfcDoor",
+            "expected_property": "FireRating"
+        },
+        {
+            "element_type": "IfcWall",
+            "expected_property": "IsExternal"
+        },
+        {
+            "element_type": "IfcWindow",
+            "expected_property": "IsExternal"
+        },
+        {
+            "element_type": "IfcColumn",
+            "expected_property": "LoadBearing"
+        },
+        {
+            "element_type": "IfcBeam",
+            "expected_property": "LoadBearing"
+        }
+    ],
+    "q08_permitted_values": [
+        {
+            "property": "IsExternal",
+            "allowed": [
+                "TRUE",
+                "FALSE",
+                "YES",
+                "NO",
+                "1",
+                "0"
+            ]
+        },
+        {
+            "property": "LoadBearing",
+            "allowed": [
+                "TRUE",
+                "FALSE",
+                "YES",
+                "NO",
+                "1",
+                "0"
+            ]
+        },
+        {
+            "property": "Combustible",
+            "allowed": [
+                "TRUE",
+                "FALSE",
+                "YES",
+                "NO",
+                "1",
+                "0"
+            ]
+        },
+        {
+            "property": "Status",
+            "allowed": [
+                "NEW",
+                "EXISTING",
+                "DEMOLISH",
+                "TEMPORARY",
+                "PLANNED"
+            ]
+        }
+    ]
+}

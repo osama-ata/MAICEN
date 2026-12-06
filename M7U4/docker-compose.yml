@@ -1,0 +1,12 @@
+services:
+  neo4j:
+    image: neo4j:latest
+    container_name: local-neo4j
+    ports:
+      - "7474:7474" # HTTP
+      - "7687:7687" # Bolt
+    volumes:
+      - ./neo4j/data:/data
+      - ./neo4j/logs:/logs
+    environment:
+      - NEO4J_AUTH=neo4j/TestPass2026!
