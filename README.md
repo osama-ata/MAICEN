@@ -29,7 +29,7 @@ The repository is organized by course modules. Each module's folder contains the
 ├── M9U1/   Parametric urbanism: Al Mubarraz
 ├── M9U2/   Individual assignment
 ├── M9U3/   Shuqaiq 4 digital twin roadmap
-├── M9U4/   ArcGIS Online diagnosis map
+├── projects/  Related projects
 └── README.md
 ```
 
@@ -55,7 +55,6 @@ The repository is organized by course modules. Each module's folder contains the
 | [M9U1](./M9U1/) | Parametric Urbanism: Al Mubarraz                 | Report, slides, Grasshopper definition and screenshots for a parametric urbanism study.                                                                         |
 | [M9U2](./M9U2/) | Individual Assignment                            | Report and slides.                                                                                                                                              |
 | [M9U3](./M9U3/) | Shuqaiq 4 Digital Twin Roadmap                   | Digital twin roadmap report for Shuqaiq 4.                                                                                                                      |
-| [M9U4](./M9U4/) | ArcGIS Online Diagnosis Map                      | Web-map diagnosis and deliverables for South New Brighton / Southshore, Christchurch.                                                                           |
 
 ## Group Work
 
@@ -65,7 +64,13 @@ Group assignments are credited to the whole team and are not republished here.
 - **M6U1-U2**: Parametric Building Design with Grasshopper and Rhino.Inside Revit, Group 5.
 - **M6U3**: BIM workflow automation analysis and redesign, group assignment.
 - **M3U1-U2**, **M5U1**, **M7U1**, **M8U1**: Group 5 assignments.
-- **M10**: Final Master's Project, Group 5.
+- **M9U4**: Porte de la Chapelle client briefing, Group 5.
+- **M10**: Final Master's Project, Group 5: BIM Guard. See <https://github.com/maicen/bim-guard>.
+
+## Projects
+
+- [BIM Guard](https://github.com/maicen/bim-guard) and [BIM Guard evaluation](https://github.com/maicen/bim-guard-evaluation): the Group 5 Final Master's Project (M10).
+- [`projects/arcgis-south-new-brighton`](./projects/arcgis-south-new-brighton/): ArcGIS Online diagnosis map for South New Brighton / Southshore, Christchurch.
 
 ## Running the Code
 
