@@ -108,9 +108,26 @@ jupyter notebook M4U1/M4U1_Predictive_Engine.ipynb
 python3 M4U2/m4_u2_nlp_assignment_02.py
 ```
 
+## How to Cite
+
+If you reference this repository or any module in your MAICEN coursework or research, please cite it as:
+
+```bibtex
+@software{ata_maicen_1125,
+  author       = {Ata, Osama},
+  title        = {Master's in AI for Architecture and Construction (MAICEN-1125)},
+  year         = {2025},
+  publisher    = {GitHub},
+  url          = {https://github.com/osama-ata/MAICEN},
+  note         = {ORCID: https://orcid.org/0009-0006-2951-5712}
+}
+```
+
+Citation metadata is also provided in [`CITATION.cff`](./CITATION.cff).
+
 ## About the Author
 
-This repository is maintained by **Osama Ata**.
+This repository is maintained by **Osama Ata** ([ORCID](https://orcid.org/0009-0006-2951-5712)).
 
 - GitHub: [osama-ata](https://github.com/osama-ata)
 - LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/osama-ata/)

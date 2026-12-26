@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Master's in AI for Architecture and Construction (MAICEN-1125)"
+message: "If you use this repository or reference any module in your MAICEN studies or research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Ata
+    given-names: Osama
+    orcid: "https://orcid.org/0009-0006-2951-5712"
+repository-code: "https://github.com/osama-ata/MAICEN"
+url: "https://github.com/osama-ata/MAICEN"
+license: MIT
+keywords:
+  - MAICEN
+  - MAICEN-1125
+  - Zigurat Institute of Technology
+  - AI in Construction
+  - AECO
+  - openBIM
+  - IFC
+  - FIDIC
+  - BIM Guard
